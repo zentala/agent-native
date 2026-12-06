@@ -106,3 +106,5 @@ packages/core/corpus.tmp-*/
 
 e2e/beta/playwright-report/
 e2e/beta/test-results/
+
+.plan/worktrees/
